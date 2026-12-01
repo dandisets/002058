@@ -20,9 +20,9 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: surgical technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 64116437121
-  numberOfFiles: 92
-  numberOfSubjects: 90
+  numberOfBytes: 93889191257
+  numberOfFiles: 106
+  numberOfSubjects: 104
   schemaKey: AssetsSummary
   species:
   - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
