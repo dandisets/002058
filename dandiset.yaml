@@ -3,38 +3,19 @@
 # and obtained from the dandiarchive.
 '@context': 
   https://raw.githubusercontent.com/dandi/schema/master/releases/0.7.0/context.json
-about: []
+about:
+- name: MNTB
+  schemaKey: Anatomy
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
 assetsSummary:
-  approach:
-  - name: microscopy approach; cell population imaging
-    schemaKey: ApproachType
-  dataStandard:
-  - identifier: RRID:SCR_015242
-    name: Neurodata Without Borders (NWB)
-    schemaKey: StandardsType
-  measurementTechnique:
-  - name: one-photon microscopy technique
-    schemaKey: MeasurementTechniqueType
-  - name: surgical technique
-    schemaKey: MeasurementTechniqueType
-  numberOfBytes: 159786814707
-  numberOfFiles: 125
-  numberOfSubjects: 121
+  numberOfBytes: 0
+  numberOfFiles: 0
   schemaKey: AssetsSummary
-  species:
-  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
-    name: Mus musculus - House mouse
-    schemaKey: SpeciesType
-  variableMeasured:
-  - OpticalChannel
-  - ImagingPlane
-  - OnePhotonSeries
-citation: Lu, Yong (2026) Development of calcium signaling in postsynaptic neurons
-  of the medial nucleus of the trapezoid body in the mouse (Version draft) [Data set].
-  DANDI Archive. https://dandiarchive.org/dandiset/002058/draft
+citation: Lu, Yong; National Institutes of Health (2026) Development of calcium signaling
+  in postsynaptic neurons of the medial nucleus of the trapezoid body in the mouse
+  (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/002058/draft
 contributor:
 - affiliation: []
   email: ylu@neomed.edu
@@ -47,6 +28,15 @@ contributor:
   schemaKey: Person
 - name: Wang, Huimei
   schemaKey: Person
+- awardNumber: R01DC022539
+  contactPoint:
+  - schemaKey: ContactPoint
+  identifier: https://ror.org/01cwqze88
+  includeInCitation: true
+  name: National Institutes of Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
 dateCreated: '2026-11-13T18:35:30.892871+00:00'
 description: This dataset contains microscopy images, electrophysiological recordings,
   and associated metadata supporting the findings that calcium signaling mediated
@@ -69,7 +59,12 @@ name: Development of calcium signaling in postsynaptic neurons of the medial nuc
   of the trapezoid body in the mouse
 protocol:
 - https://doi.org/10.1007/s10162-026-01066-8
-relatedResource: []
+relatedResource:
+- identifier: 'doi: 10.1007/s10162-026-01066-8'
+  name: Development of Calcium Signaling in Postsynaptic Neurons of the Medial Nucleus
+    of the Trapezoid Body in the Mouse
+  relation: dcite:IsPublishedIn
+  schemaKey: Resource
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.7.0
